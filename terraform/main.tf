@@ -1,4 +1,4 @@
-﻿resource "aws_s3_bucket" "data_lake" {
+resource "aws_s3_bucket" "data_lake" {
   bucket        = "ucv-data-platform"
   force_destroy = true
 }
